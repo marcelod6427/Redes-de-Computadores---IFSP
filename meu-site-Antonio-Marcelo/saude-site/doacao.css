@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fafafa;
+}
+
+.navbar {
+    background: red;
+    padding: 14px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 50px;
+    cursor: pointer;
+}
+
+.menu {
+    list-style: none;
+    margin-left: auto;
+    display: flex;
+    gap: 25px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.titulo {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 34px;
+}
+
+.texto-intro {
+    text-align: center;
+    max-width: 900px;
+    margin: 15px auto 45px;
+    font-size: 19px;
+    line-height: 30px;
+}
+
+.evento-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    max-width: 1200px;
+    margin: auto;
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.evento-texto {
+    width: 45%;
+    font-size: 18px;
+    line-height: 30px;
+    text-align: justify;
+}
+
+.evento-texto h2 {
+    margin-top: 0;
+    font-size: 26px;
+    color: #b30000;
+}
+
+.chamada-final {
+    margin-top: 25px;
+    font-size: 20px;
+    color: #b30000;
+    font-weight: bold;
+}
+
+.evento-imagem {
+    width: 430px;
+    height: 450px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 3px solid #b30000;
+    background: #ddd;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease-in-out;
+}
+
+.evento-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    filter: none;
+
+    transition: transform 0.4s ease-in-out;
+}
+
+.evento-imagem:hover img {
+    transform: scale(1.05);
+}
+
+.evento-imagem:hover {
+    transform: translateY(-5px);
+}
+
+.rodape {
+    margin-top: 60px;
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px 15px;
+    font-size: 16px;
+    line-height: 26px;
+    border-top: 3px solid #ccc;
+}
+
+.rodape strong {
+    color: #ff4444;
+}
